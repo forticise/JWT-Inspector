@@ -1,0 +1,6 @@
+{
+  "name": "Forticise JWT Inspector",
+  "description": "Free, open-source JWT decoder, signature verifier, and security inspector. Analyze JSON Web Tokens locally in your browser with Forticise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
